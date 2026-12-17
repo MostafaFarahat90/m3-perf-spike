@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+    <title>فسيفساء · تجربة الأداء</title>
+    <meta name="claude:search" content="صفحة اختبار أداء للعبة فسيفساء (match-3). لوحة من 56 قطعة ملونة مرسومة بـWebGL، بتدوس على أي قطعة فتنفجر قنبلة بوميض وهزّة وشظايا، وفيه زرار تفجير تلقائي. عدّاد في الركن بيعرض عدد الفريمات في الثانية وأسوأ فريم ونسبة الفريمات البطيئة." />
+    <style>
+      html, body { margin: 0; height: 100%; background: #1e1440; overflow: hidden; touch-action: none; font-family: system-ui, sans-serif; }
+      #stage { position: fixed; inset: 0; }
+      #stage canvas { display: block; }
+      #bar { position: fixed; inset-inline: 0; bottom: 0; display: flex; gap: 8px; align-items: center; justify-content: center; padding: 10px 10px calc(10px + env(safe-area-inset-bottom)); }
+      #bar button { font: 700 15px system-ui, sans-serif; min-height: 44px; padding: 0 14px; border: 0; border-radius: 12px; background: #fff6df; color: #5a3200; }
+      #bar button.on { background: #ff6b4a; color: #fff; }
+      #count { color: #fff; font-weight: 700; min-width: 70px; text-align: center; }
+      #info { position: fixed; top: 6px; right: 8px; color: rgba(255, 255, 255, 0.6); font-size: 11px; direction: ltr; }
+    </style>
+    <script type="module" crossorigin src="./assets/spike-CzJbi3yc.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/State-Bji3ioXC.js">
+    <link rel="modulepreload" crossorigin href="./assets/colorToUniform-EH2DDweh.js">
+    <link rel="modulepreload" crossorigin href="./assets/BufferResource-UkRykves.js">
+    <link rel="modulepreload" crossorigin href="./assets/GlUniformGroupSystem-ByA64PqS.js">
+    <link rel="modulepreload" crossorigin href="./assets/GpuUboSystem-BfkR7rT0.js">
+    <link rel="modulepreload" crossorigin href="./assets/ImageSource-DiSg6ENC.js">
+    <link rel="modulepreload" crossorigin href="./assets/init-DymtViF3.js">
+    <link rel="modulepreload" crossorigin href="./assets/getTextureBatchBindGroup-CPg_Gycx.js">
+    <link rel="modulepreload" crossorigin href="./assets/Graphics-Du4whRg1.js">
+  </head>
+  <body>
+    <div id="stage"></div>
+    <div id="info"></div>
+    <div id="bar">
+      <button id="auto">تفجير تلقائي</button>
+      <span id="count">قنابل: 0</span>
+      <button id="reset">تصفير العدّاد</button>
+    </div>
+  </body>
+</html>
